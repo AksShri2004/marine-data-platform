@@ -1,0 +1,8 @@
+# Marine Data Platform - User Manual
+
+## Adding New Data Files
+
+### Ocean Data (CSV)
+**Required columns**: date, latitude, longitude, depth_m, temperature_c, salinity, oxygen_mgL
+
+**Format example**:

@@ -1,0 +1,4 @@
+sample_id,date,latitude,longitude,species,abundance
+S001,2023-01-15,10.0,76.0,Sardinella_longiceps,120
+S002,2023-02-15,10.0,76.0,Sardinella_longiceps,95
+S003,2023-03-15,10.0,76.0,Thunnus_albacares,8

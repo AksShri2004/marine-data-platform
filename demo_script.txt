@@ -1,0 +1,4 @@
+# Marine Data Platform - Demo Script (4 minutes)
+
+## Setup (30 seconds)
+1. Open terminal and run:
